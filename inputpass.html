@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>input password</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      #div {
+        height: 300px;
+        width: 300px;
+        border: 4px solid black;
+        text-align: center;
+        margin-top: 100px;
+        padding: 100px 70px;
+        border-radius: 20px;
+        position: relative;
+        background-image: linear-gradient(
+          rgb(146, 186, 221),
+          rgb(39, 39, 205),
+          rgb(114, 182, 241),
+          rgb(69, 132, 187),
+          navy
+        );
+
+        animation: div1 5s infinite linear;
+      }
+      @keyframes div1 {
+        0%,
+        100% {
+          transform: scaleX(1);
+          transform: scaleY(1);
+        }
+        50% {
+          transform: scaleX(1.3);
+          transform: scaleY(1.2);
+        }
+      }
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: repeating-linear-gradient(
+          45deg,
+          black,
+          rgba(255, 255, 255, 0.169),
+          rgba(255, 255, 255, 0.374),
+          rgba(255, 255, 255, 0.443)
+        );
+        background-color: black;
+      }
+      #btn {
+        margin-top: 20px;
+        margin-bottom: 20px;
+        width: 160px;
+        border: 2px solid navy;
+      }
+      #btn2 {
+        background-color: blue;
+        color: wheat;
+        border: 2px solid rgb(98, 164, 222);
+        width: 90px;
+        height: 30px;
+        border-radius: 30px;
+      }
+      #input {
+        height: 30px;
+        border: 4px solid navy;
+        border-radius: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="div">
+      <input id="input" type="password" placeholder="Enter your password" />
+      <br />
+      <button id="btn" onclick="showpass()">Show your password</button><br />
+      <button id="btn2">Log in</button>
+    </div>
+  </body>
+  <script>
+    const showpass = () => {
+      if (input.type === "password") {
+        input.type = "text";
+        document.getElementById("btn").innerText = "hide  your password";
+      } else {
+        input.type = "password";
+        document.getElementById("btn").innerText = "show your password";
+      }
+    };
+  </script>
+</html>
